@@ -1,17 +1,24 @@
-# prayer_times
+الكود اهو، حطه في C:\dev\prayer_times\README.md
 
-A new Flutter project.
+# Prayer Times — مواقيت الصلاة
 
-## Getting Started
+Live: https://aatef2112002.github.io/prayer_times/
 
-This project is a starting point for a Flutter application.
+A Flutter web app that shows the daily prayer times for any city, fetched live from the Aladhan REST API.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Fetches live prayer times from a public REST API with no key, parses the JSON and shows Fajr to Isha.
+- Shows the Hijri date next to the city.
+- Search by city and country, with pull to refresh.
+- Handles loading, network failure and retry states explicitly.
+- Full Arabic interface with RTL layout.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech
+
+Flutter - http - intl - flutter_localizations - GitHub Pages for the web build.
+
+## Run locally
+
+flutter pub get
+flutter run -d chrome
